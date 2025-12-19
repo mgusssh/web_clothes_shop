@@ -1,0 +1,277 @@
+/* base */
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: "Rubik", sans-serif;
+    margin: 0;
+    color: #333;
+    font-size: 18px;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.container {
+    max-width: 900px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 56px;
+    margin: 0;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+h3, p{
+    margin: 0px;
+}
+
+.logo img {
+    width: 40px;
+}
+
+.header_inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    position: relative;
+    transition: transform .2s;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 2px;
+    background: #6c63ff;
+    transition: width .3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+nav a:hover {
+    transform: translateY(-2px);
+}
+
+/* hero */
+.hero {
+    position: relative;
+    height: 350px;
+    background: url("public/clothes.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(175, 175, 175, 0.45);
+}
+
+.hero_content {
+    position: relative;
+    text-align: center;
+    color: #fff;
+    animation: heroFade 1.2s ease;
+}
+
+.hero_content p {
+    font-size: 20px;
+    opacity: .9;
+}
+
+/* about */
+.about {
+    padding: 50px 0;
+    text-align: center;
+}
+
+/* catalog */
+.catalog {
+    padding: 70px 0;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    box-shadow: 0 0 15px #f4f4ff;
+    padding: 20px;
+    border-radius: 12px;
+    flex: 1 1 250px;
+    transition: transform .3s;
+}
+
+.card h3{
+    margin-top: 10px;
+}
+
+.card p{
+    margin: 10px 0px;
+    color: #6c63ff;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* calculator */
+/* ===== CALCULATOR FULL WIDTH BACKGROUND ===== */
+.calculator_bg {
+    padding: 50px 60px;
+}
+
+/* основной блок */
+.calculator_block {
+    max-width: 700px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 10px 40px 20px;
+    box-shadow: 0 0 40px #f4f4ff;
+}
+
+.calculator_block h2 {
+    text-align: center;
+}
+
+/* форма */
+.calc_form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* строка товара */
+.calc_item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* инфо о товаре */
+.item_info {
+    display: flex;
+    flex-direction: column;
+}
+
+.item_name {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.item_price {
+    font-size: 16px;
+    font-weight: 500;
+    color: #6c63ff;
+    margin-top: 4px;
+}
+
+/* количество */
+.calc_item input {
+    width: 90px;
+    padding: 8px 10px;
+    font-size: 18px;
+    text-align: center;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* кнопка */
+.calc_form button {
+    margin-top: 15px;
+    padding: 14px;
+    font-size: 20px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #6c63ff, #857cff);
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    transition: transform .2s;
+}
+
+.calc_form button:hover {
+    transform: scale(1.04);
+}
+
+/* результат */
+#result {
+    margin-top: 10px;
+    font-size: 26px;
+    font-weight: 700;
+    color: #333;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: .4s;
+}
+
+#result.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* footer */
+.footer {
+    background: #f2f2ff;
+    padding: 30px 0;
+    font-size: 16px;
+}
+
+/* animations */
+@keyframes heroFade {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}

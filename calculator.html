@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="public/logo.svg">
+    <link rel="stylesheet" href="styles.css">
+    <title>Расчёт стоимости</title>
+</head>
+
+<body>
+<header class="header">
+    <div class="container header_inner">
+        <div class="logo">
+            <img src="public/logo.svg" alt="Логотип">
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="calculator.html">Расчёт</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- фон на всю ширину -->
+    <section class="calculator_bg">
+        <div class="container">
+            <div class="calculator_block">
+                <h2>Расчёт стоимости заказа</h2>
+
+                <div class="calc_form">
+                    <!-- товар -->
+                    <div class="calc_item">
+                        <div class="item_info">
+                            <span class="item_name">Футболка</span>
+                            <span class="item_price">1200 ₽</span>
+                        </div>
+                        <input type="number" id="tshirt" min="0" value="0">
+                    </div>
+
+                    <div class="calc_item">
+                        <div class="item_info">
+                            <span class="item_name">Джинсы</span>
+                            <span class="item_price">3500 ₽</span>
+                        </div>
+                        <input type="number" id="jeans" min="0" value="0">
+                    </div>
+
+                    <div class="calc_item">
+                        <div class="item_info">
+                            <span class="item_name">Куртка</span>
+                            <span class="item_price">5500 ₽</span>
+                        </div>
+                        <input type="number" id="jacket" min="0" value="0">
+                    </div>
+
+                    <button onclick="calculate()">Рассчитать стоимость</button>
+
+                    <p id="result">Итого: 0 ₽</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <p>2025 — Выполнила: Гущина М.А.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
